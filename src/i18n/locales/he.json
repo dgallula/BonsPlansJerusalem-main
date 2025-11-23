@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "restaurants": "מסעדות",
+    "deals": "הצעות",
+    "blog": "בלוג",
+    "contact": "צור קשר",
+    "login": "התחברות",
+    "register": "הרשמה",
+    "admin": "ניהול",
+    "logout": "התנתקות"
+  },
+  "categories": {
+    "title": "חיפוש לפי קטגוריה",
+    "israeli": "מטבח ישראלי",
+    "dairy": "מסעדה חלבית",
+    "japanese": "מטבח יפני",
+    "italian": "מטבח איטלקי",
+    "cafes": "בתי קפה",
+    "international": "בינלאומי",
+    "vegetarian": "צמחוני",
+    "gourmet": "גורמה",
+    "badatz": "בד״ץ",
+    "mehadrin": "מהדרין",
+    "rabbanut": "רבנות"
+  },
+  "restaurants": {
+    "title": "מסעדות",
+    "kosher": "כשר",
+    "featured": {
+      "title": "מסעדות מומלצות",
+      "denaya": {
+        "name": "דנאיה",
+        "location": "כנפי נשרים",
+        "description": "מסעדה חלבית מעודנת בשכונת מגורים המציעה מטבח ים תיכוני מודרני"
+      },
+      "sushi": {
+        "name": "יפניקה",
+        "location": "סינמה סיטי",
+        "description": "מסעדה יפנית כשרה מודרנית עם סושי טרי ואווירה עכשווית"
+      },
+      "haiPizza": {
+      }
+    },
+    "kosher": "כשר"
+  }
+}

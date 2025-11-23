@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "restaurants": "Restaurants",
+    "deals": "Bons Plans",
+    "blog": "Blog",
+    "contact": "Contact",
+    "login": "Connexion",
+    "register": "Inscription",
+    "admin": "Administration",
+    "logout": "Déconnexion"
+  },
+  "hero": {
+    "title": "Découvrez les Meilleurs Restaurants de Jérusalem",
+    "subtitle": "Guide complet pour une expérience culinaire unique",
+    "search": "Rechercher un restaurant, une cuisine..."
+  },
+  "restaurants": {
+    "title": "Restaurants",
+    "search": "Rechercher un restaurant...",
+    "noResults": "Aucun restaurant ne correspond à votre recherche.",
+    "location": "Localisation",
+    "rating": "Note",
+    "reviews": "avis",
+    "kosher": "Casher",
+    "featured": {
+      "title": "Restaurants Recommandés",
+      "denaya": {
+        "name": "Denaya",
+        "location": "Kanfe Nesharim",
+        "description": "Restaurant halavi raffiné dans un quartier résidentiel"
+      },
+      "sushi": {
+        "name": "Japanika",
+        "location": "Cinema City",
+        "description": "Restaurant japonais casher moderne avec sushi frais et ambiance contemporaine"
+      },
+      "haiPizza": {
+        "name": "Hai Pizza",
+        "location": "Service à domicile - Tout Israël",
+        "description": "L'authentique pizza napolitaine chez vous, préparée sur place"
+      }
+    },
+    "price": {
+      "low": "€",
+      "medium": "€€",
+      "high": "€€€"
+    }
+  },
+  "categories": {
+    "title": "Explorer par Catégorie",
+    "israeli": "Cuisine Israélienne",
+    "dairy": "Cuisine Laitière",
+    "japanese": "Cuisine Japonaise",
+    "italian": "Cuisine Italienne",
+    "cafes": "Cafés",
+    "international": "International",
+    "vegetarian": "Végétarien",
+    "gourmet": "Gastronomique",
+    "badatz": "Badatz",
+    "mehadrin": "Mehadrin",
+    "rabbanut": "Rabbanut"
+  },
+  "splash": {
+    "title": "BonsPlansJerusalem",
+    "subtitle": "Découvrez les meilleurs restaurants de la ville sainte"
+  },
+  "footer": {
+    "rights": "© 2024 BonsPlansJerusalem. Tous droits réservés."
+  }
+}

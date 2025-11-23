@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "restaurants": "Restaurants",
+    "deals": "Deals",
+    "blog": "Blog",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "admin": "Administration",
+    "logout": "Logout"
+  },
+  "categories": {
+    "title": "Explore by Category",
+    "israeli": "Israeli Cuisine",
+    "dairy": "Dairy Restaurant",
+    "japanese": "Japanese Cuisine",
+    "italian": "Italian Cuisine",
+    "cafes": "Cafés",
+    "international": "International",
+    "vegetarian": "Vegetarian",
+    "gourmet": "Gourmet",
+    "badatz": "Badatz",
+    "mehadrin": "Mehadrin",
+    "rabbanut": "Rabbanut"
+  },
+  "restaurants": {
+    "title": "Restaurants",
+    "kosher": "Kosher",
+    "featured": {
+      "title": "Featured Restaurants",
+      "denaya": {
+        "name": "Denaya",
+        "location": "Kanfe Nesharim",
+        "description": "Refined dairy restaurant in a residential neighborhood offering modern Mediterranean cuisine"
+      },
+      "sushi": {
+        "name": "Japanika",
+        "location": "Cinema City",
+        "description": "Modern kosher Japanese restaurant with fresh sushi and contemporary atmosphere"
+      },
+      "haiPizza": {
+        "name": "Hai Pizza",
+        "location": "Home delivery - All Israel",
+        "description": "Authentic Neapolitan pizza at your home, prepared on-site"
+      }
+    },
+    "kosher": "Kosher"
+  }
+}
